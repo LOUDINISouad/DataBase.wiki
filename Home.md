@@ -1,5 +1,5 @@
 Welcome to the DataBase wiki!
-before we start our mission we need to [Connect our sqlite database with python ](https://reintech.io/blog/connect-to-database-with-python)
+before we start our missions we need to [Connect our sqlite database with python ](https://reintech.io/blog/connect-to-database-with-python)
 ## Mission 1: "The Art of Indexing"
 _**Understanding Indexing:**_
 **Indexes are like specialized catalogs in a library.** They don't hold the actual books (data) themselves, but they help you quickly find the information you need by pointing to the relevant locations. In a database, indexes work similarly for tables. They are additional data structures created on specific columns in a table that allow for faster retrieval of data based on certain conditions.
