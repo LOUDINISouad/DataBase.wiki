@@ -33,6 +33,7 @@ Effectively combining data manipulation and management allows you to maintain ac
 
 Joins in Relational Databases:
 In the context of relational databases, a** join** is a mechanism used to combine rows from two or more tables based on a related column between them. The INNER JOIN is one of the most common types of joins, and it returns only the rows where there is a match between the columns specified in the join condition.
+
 Components:
 * Tables: Organize data in rows (records) and columns (attributes).
 * Relationships: Defined through common columns (foreign keys) linking data between tables.
