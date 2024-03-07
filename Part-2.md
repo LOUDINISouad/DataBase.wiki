@@ -1,2 +1,2 @@
 #Part 2
-## � Mastering Advanced SQL Techniques �
+##  🎓 Mastering Advanced SQL Techniques 🎓
