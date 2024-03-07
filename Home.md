@@ -39,6 +39,10 @@ Components:
 * Relationships: Defined through common columns (foreign keys) linking data between tables.
 * JOIN condition: Specifies which columns from each table to compare for matching values.
 In essence, INNER JOIN lets you extract specific data by combining related information from multiple tables in a single operation.
+`SELECT column_name(s)`
+`FROM table1`
+`INNER JOIN table2`
+`ON table1.column_name = table2.column_name;`
 
 
 
