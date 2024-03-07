@@ -13,6 +13,22 @@ Data querying is the process of retrieving specific information from a database 
 Imagine the customers table as a giant spreadsheet containing information about your customers. Each row represents a single customer, and each column holds a specific detail, like their name, address, city, etc.
 4. In SQL, **filtering** refers to the process of selecting specific rows from a table based on certain conditions. This allows you to narrow down the results to only the data you're interested in.
 
+## Mission 2: "Data Manipulation & Management" 📜
+1. Data Manipulation:
+This involves **altering, organizing, and restructuring existing data **to make it more usable and valuable. It includes activities like:
+* Inserting: Adding new data to a database, such as creating a new customer record.
+* Updating: Modifying existing data, such as changing a customer's address.
+* Deleting: Removing unwanted or outdated data, such as deleting an inactive customer record.
+* Sorting: Arranging data based on specific criteria, like ordering customers alphabetically.
+* Filtering: Selecting specific data that meets certain conditions, like finding customers in a particular city.
+2. Data Management:
+This focuses on the overall** planning, organization, and control of data throughout its lifecycle.** It includes:
+* Defining data standards: Establishing guidelines for data format, consistency, and quality.
+* Implementing security measures: Protecting data from unauthorized access, modification, or loss.
+* Creating backups: Ensuring data can be recovered in case of system failure.
+* Monitoring data usage: Tracking how data is accessed and used within the system.
+Effectively combining data manipulation and management allows you to maintain accurate, organized, and accessible data that can be used to make informed decisions and improve various aspects of your operations.
+
 
 
 
