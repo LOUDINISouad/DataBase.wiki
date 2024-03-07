@@ -29,6 +29,15 @@ This focuses on the overall** planning, organization, and control of data throug
 * Monitoring data usage: Tracking how data is accessed and used within the system.
 Effectively combining data manipulation and management allows you to maintain accurate, organized, and accessible data that can be used to make informed decisions and improve various aspects of your operations.
 
+## Mission 3: "Simple Joins & Relationships"
+
+Joins in Relational Databases:
+In the context of relational databases, a** join** is a mechanism used to combine rows from two or more tables based on a related column between them. The INNER JOIN is one of the most common types of joins, and it returns only the rows where there is a match between the columns specified in the join condition.
+Components:
+* Tables: Organize data in rows (records) and columns (attributes).
+* Relationships: Defined through common columns (foreign keys) linking data between tables.
+* JOIN condition: Specifies which columns from each table to compare for matching values.
+In essence, INNER JOIN lets you extract specific data by combining related information from multiple tables in a single operation.
 
 
 
