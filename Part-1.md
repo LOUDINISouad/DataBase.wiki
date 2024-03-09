@@ -1,6 +1,6 @@
 Welcome to the DataBase wiki!
 before we start our missions we need to [Connect our sqlite database with python ](https://reintech.io/blog/connect-to-database-with-python)
-# Part 1:
+# 🚀 Basic SQL Practice 📚
 ## Mission 1: "SQL Basics & Data Querying" 🎓
 1. SQL Basics:
 SQL (Structured Query Language) is a special language used to communicate with relational databases. It allows you to perform various tasks such as:
