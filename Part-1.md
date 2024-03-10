@@ -44,6 +44,9 @@ In essence, INNER JOIN lets you extract specific data by combining related infor
 `INNER JOIN table2`
 `ON table1.column_name = table2.column_name;`
 
+## Mission 4: "Grouping Data & Aggregations" 🔄
+
+
 
 
 
