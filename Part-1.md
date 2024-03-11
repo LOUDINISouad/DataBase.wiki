@@ -43,6 +43,8 @@ In essence, INNER JOIN lets you extract specific data by combining related infor
 `FROM table1`
 `INNER JOIN table2`
 `ON table1.column_name = table2.column_name;`
+* **(INNER) JOIN **: Returns records that have matching values in both tables.
+* **LEFT (OUTER) JOIN** : Returns all records from the left table, and the matched records from the right table.
 
 ## Mission 4: "Grouping Data & Aggregations" 🔄
 Aggregate functions operate on groups of data created by the `GROUP BY` clause and return a single summarized value for each group:
