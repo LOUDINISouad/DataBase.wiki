@@ -45,6 +45,14 @@ In essence, INNER JOIN lets you extract specific data by combining related infor
 `ON table1.column_name = table2.column_name;`
 
 ## Mission 4: "Grouping Data & Aggregations" 🔄
+Aggregate functions operate on groups of data created by the `GROUP BY` clause and return a single summarized value for each group:
+
+* **COUNT(*)**: Counts the total number of rows in each group.
+* **AVG(column_name)**: Calculates the average value of the specified column within each group.
+* **MAX(column_name)**: Returns the maximum value of the specified column within each group.
+* **MIN(column_name)**: Returns the minimum value of the specified column within each group.
+
+## Mission 5: "Subqueries & Nested Queries" 📦
 
 
 
