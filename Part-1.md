@@ -80,10 +80,13 @@ To see all cases, Read this blog post [Here](https://medium.com/@marquesjef/leve
 ## Mission 6: "Database Functions & Expressions" ⚡
 
 
+## Mission 7: "Data Integrity & Constraints" 🌊
+Data integrity ensures data is valid, accurate and consistent across the database. This is important for reliability and avoiding errors.
+Constraints are rules enforced by the database to maintain integrity. The main ones are:
 
-
-
-
-
+* PRIMARY KEY - Uniquely identifies each row in a table
+* FOREIGN KEY - Links a column to a PRIMARY KEY in another table to enforce relationships
+* NOT NULL - Requires a column to not be empty
+* UNIQUE - Requires all values in a column to be unique
 
 
