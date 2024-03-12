@@ -59,8 +59,11 @@ Aggregate functions operate on groups of data created by the `GROUP BY` clause a
 
 Syntax of a Basic Subquery:
 `SELECT column1, column2`
+
 `FROM table1`
-**WHERE column3 operator (SELECT column4 FROM table2 WHERE condition);**
+
+`WHERE column3 operator (SELECT column4 FROM table2 WHERE condition);`
+
 In this syntax:
 * table1 is the outer query's table.
 * column1, column2, and column3 are columns from table1.
