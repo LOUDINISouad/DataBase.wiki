@@ -77,6 +77,7 @@ There are a few rules that subqueries must follow:
 4. A subquery can’t be nested in a SET command. The SET command is used with UPDATE to specify which columns (and values) are to be updated in a table.
 To see all cases, Read this blog post [Here](https://medium.com/@marquesjef/leveraging-subqueries-in-sql-enhancing-data-aggregation-with-case-and-having-bbfc9aaeda2)
 
+## Mission 6: "Database Functions & Expressions" ⚡
 
 
 
