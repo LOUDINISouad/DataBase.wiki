@@ -55,6 +55,8 @@ Aggregate functions operate on groups of data created by the `GROUP BY` clause a
 * **MIN(column_name)**: Returns the minimum value of the specified column within each group.
 
 ## Mission 5: "Subqueries & Nested Queries" 📦
+* **A subquery** is a query that is nested inside a SELECT , INSERT , UPDATE , or DELETE statement, or inside another subquery. 
+* Subqueries (also known as inner queries or nested queries) are a tool for performing operations in multiple steps. For example, if you wanted to take the sums of several columns, then average all of those values, you'd need to do each aggregation in a distinct step.
 
 
 
