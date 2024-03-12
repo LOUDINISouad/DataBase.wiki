@@ -55,9 +55,24 @@ Aggregate functions operate on groups of data created by the `GROUP BY` clause a
 * **MIN(column_name)**: Returns the minimum value of the specified column within each group.
 
 ## Mission 5: "Subqueries & Nested Queries" 📦
-* **A subquery** is a query that is nested inside a SELECT , INSERT , UPDATE , or DELETE statement, or inside another subquery. 
-* Subqueries (also known as inner queries or nested queries) are a tool for performing operations in multiple steps. For example, if you wanted to take the sums of several columns, then average all of those values, you'd need to do each aggregation in a distinct step.
+**A subquery** is a SQL query nested within another query, allowing you to retrieve data from one or more tables based on the result of an inner query. **Subqueries** can be used in various SQL statements, including _SELECT, INSERT, UPDATE, and DELETE_, but they are most commonly found in the WHERE clause of a SELECT statement.
 
+Syntax of a Basic Subquery:
+`SELECT column1, column2`
+`FROM table1`
+**WHERE column3 operator (SELECT column4 FROM table2 WHERE condition);**
+In this syntax:
+* table1 is the outer query's table.
+* column1, column2, and column3 are columns from table1.
+* condition is a condition that filters rows from table2.
+* column4 is a column from table2.
+* operator is a comparison operator such as =, >, <, etc.
+There are a few rules that subqueries must follow:
+1. Subqueries must be **enclosed within parentheses**
+2. A subquery can have only one column specified in the SELECT clause. But if you want a subquery to compare multiple columns, those columns must be selected in the main query.
+3. Subqueries that return more than one row can only be used with multiple value operators, such as the IN operator which allows you to specify multiple values in a WHERE clause.
+4. A subquery can’t be nested in a SET command. The SET command is used with UPDATE to specify which columns (and values) are to be updated in a table.
+To see all cases, Read this blog post [Here](https://medium.com/@marquesjef/leveraging-subqueries-in-sql-enhancing-data-aggregation-with-case-and-having-bbfc9aaeda2)
 
 
 
